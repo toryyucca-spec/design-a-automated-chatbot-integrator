@@ -1,2 +1,19 @@
-# design-a-automated-chatbot-integrator
-A automated chatbot with a integrator feature.
+# Design A Automated Chatbot Integrator
+
+This repository contains an auto-generated Go file for:
+
+- design a automated chatbot integrator
+- **Language**: Go
+
+## Description
+
+This file serves as a base implementation for the concept: *design a automated chatbot integrator*.  
+It can be used for educational, prototyping, or inspiration purposes.
+
+## How to Use
+
+Clone the repo, open `bnh8_design_a_automa.go` and extend or run it according to your needs.
+
+---
+
+
